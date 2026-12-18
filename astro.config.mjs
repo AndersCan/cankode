@@ -21,6 +21,10 @@ export default defineConfig({
           label: "Pip's Big Adventure",
           items: [{ label: "Privacy policy", slug: "pips-adventure/privacy" }],
         },
+        {
+          label: "Lux Aeterna",
+          items: [{ label: "Privacy policy", slug: "lux-aeterna/privacy" }],
+        },
       ],
     }),
     mdx(),
