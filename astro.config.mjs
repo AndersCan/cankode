@@ -6,6 +6,9 @@ import starlightLinksValidator from "starlight-links-validator";
 export default defineConfig({
   site: "https://anderscan.github.io",
   base: "/cankode",
+  redirects: {
+    "/may-i/privacy": "/cankode/pips-adventure/privacy/",
+  },
   integrations: [
     starlight({
       plugins: [starlightLinksValidator()],
@@ -15,8 +18,8 @@ export default defineConfig({
       social: [{ icon: "github", label: "GitHub", href: "https://github.com/AndersCan" }],
       sidebar: [
         {
-          label: "May I.",
-          items: [{ label: "Privacy policy", slug: "may-i/privacy" }],
+          label: "Pip's Big Adventure",
+          items: [{ label: "Privacy policy", slug: "pips-adventure/privacy" }],
         },
       ],
     }),
