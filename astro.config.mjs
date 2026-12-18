@@ -10,6 +10,7 @@ export default defineConfig({
     starlight({
       plugins: [starlightLinksValidator()],
       title: "cankode",
+      favicon: "/favicon.svg",
       description: "Small, private-by-default apps and open-source tools by Anders Olav Candasamy.",
       social: [{ icon: "github", label: "GitHub", href: "https://github.com/AndersCan" }],
       sidebar: [

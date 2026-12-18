@@ -23,4 +23,4 @@ Output goes to `dist/`.
 
 ## Deploy
 
-Pushes to `main` build the site and deploy it to GitHub Pages through `.github/workflows/pages.yml`. Pull requests run the build only. The workflow can also be started by hand from the Actions tab.
+Pushes to `main` (or a manual run on `main`) build the site and deploy it to GitHub Pages through `.github/workflows/pages.yml`. Pull requests run the build only. A manual run of the workflow deploys only when it is started on `main`. Pull requests never deploy.
