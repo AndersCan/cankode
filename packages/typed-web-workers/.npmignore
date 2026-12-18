@@ -1,9 +1,0 @@
-coverage/
-tests/
-src/
-.github/
-.prettierrc
-karma.conf.js
-index.html
-rollup.config.js
-tsconfig.json

@@ -1,0 +1,22 @@
+import mdx from "@astrojs/mdx";
+import starlight from "@astrojs/starlight";
+import { defineConfig } from "astro/config";
+
+export default defineConfig({
+  site: "https://anderscan.github.io",
+  base: "/cankode",
+  integrations: [
+    starlight({
+      title: "cankode",
+      description: "Small, private-by-default apps and open-source tools by Anders Olav Candasamy.",
+      social: [{ icon: "github", label: "GitHub", href: "https://github.com/AndersCan" }],
+      sidebar: [
+        {
+          label: "May I.",
+          items: [{ label: "Privacy policy", slug: "may-i/privacy" }],
+        },
+      ],
+    }),
+    mdx(),
+  ],
+});
