@@ -1,36 +1,54 @@
 ---
 title: Pip's Big Adventure privacy policy
-description: "What Pip's Big Adventure does with your data. Short version: nothing."
+description: "What Pip's Big Adventure does with your data. Short version: no account, no ads, no tracking, and one optional street map that uses your approximate location."
 ---
 
-Last updated: 18 December 2026
+Last updated: 23 December 2026
 
 Pip's Big Adventure is a short card game for iOS and Android. This policy covers both apps.
 
 ## What we collect
 
-Nothing. The game has no account, no analytics, no advertising, no crash reporting and no third-party code. It makes no network connection: the app does not request internet access, and every screen, font and sound ships inside the app.
+The app sends nothing to us. It has no account, no analytics, no advertising and no crash reporting code. It is built with open-source libraries, and none of them is there for advertising or tracking.
 
-## What stays on your phone
-
-- The name and pet name you type, and the colour you pick, live in memory for one run only. They are cleared when you tap "Play again" or close the game, and are never written to storage or sent anywhere.
-- The game stores nothing between runs. Your answer to the notification prompt is kept by your phone in its own settings, not by the game.
-
-## Notifications
-
-The game asks once whether it may send notifications. Saying no changes one line of text; the game plays the same. If you say yes, the game schedules at most one local notification per run, titled "Pip's Big Adventure" with the text "knock. knock. knock.", only when you leave the app in the middle of a run. It is cancelled when you come back and is never sent after a run ends. It is created on your phone; nothing is sent to a server.
-
-## Sharing
-
-At the end of one route you can tap "Share" to open your phone's share sheet. The text is generic: "Pip's Big Adventure. 100%. \{n\} clauses. Returned: 0." It contains no name, colour or pet. Nothing is shared unless you tap Share and then choose where to send it; what happens next is up to you and the app you choose.
+The only server the app contacts is the map service described under "The map". Everything else in the game, including its fonts and sounds, comes with the app.
 
 ## The map
 
-One card shows a map. It is a drawing. The game never reads your location.
+The game can draw a real street map of the area around you. This is optional:
+
+- The game asks you first. Your location is read only if you tap Yes. If your phone has not yet been told whether the game may use your location, it then asks you too.
+- The game asks your phone for one approximate location reading, at most once per game. It does not follow your location.
+- The reading comes from your phone's own location service, which may itself use the network to work out where you are.
+- If your phone refuses or finds no location, no map is downloaded and the game goes on with a drawn, made-up map.
+
+What happens to the reading:
+
+- The app uses it on your phone to work out which map squares to download. It is not sent to us, and the coordinates themselves are not sent to the map service.
+- The app keeps it only in memory, and drops it when you start a new game or the app closes.
+
+The map squares come from OpenFreeMap (tiles.openfreemap.org), a public map service that we do not run. As with any web request, OpenFreeMap sees your IP address. It also sees which map squares are requested, and those show roughly which area you are in. The request does not contain your name, your pet's name or your colour. What OpenFreeMap does with requests is described in the [OpenFreeMap privacy policy](https://openfreemap.org/privacy/).
+
+Downloaded map squares may stay for a while in the ordinary web cache that the app has on your phone.
+
+## What stays on your phone
+
+- The name and pet name you type, and the colour you pick, are kept in memory for one game only. They are cleared when you tap "Play again" or the app closes. The game does not write them to storage or send them anywhere.
+- The game saves no progress and no profile. Your answers to the location and notification prompts are kept by your phone in its own settings, not by the game.
+
+## Notifications
+
+The game asks whether it may send you a notification if you step away. You can say no and keep playing. If you say yes and your phone has not yet been told whether to allow it, your phone asks you too.
+
+If notifications are allowed, the game shows at most one per game, and only when you leave the app in the middle of a game for more than a minute. It is cancelled when you come back. It is created on your phone, not sent from a server, and its text contains nothing about you.
+
+## Sharing
+
+If you tap "Share", the game opens your phone's share sheet with a short text about the game. The text does not contain your name, your pet's name, your colour or your location. Nothing is shared unless you choose where to send it; what happens next is up to you and the app you choose.
 
 ## Children
 
-The game is meant for players 13 and older and is not directed at children. It collects no data from anyone.
+The game is meant for players 13 and older and is not directed at children.
 
 ## Changes
 
