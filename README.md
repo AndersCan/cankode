@@ -4,6 +4,8 @@ The home page for cankode: the apps it publishes, their privacy policies, and th
 
 Built with [Astro](https://astro.build) and [Starlight](https://starlight.astro.build). Pages are Markdown in `src/content/docs/`. The sidebar is set in `astro.config.mjs`.
 
+What comes next is in the [roadmap](docs/ROADMAP.md).
+
 ## Preview
 
 ```sh
