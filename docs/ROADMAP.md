@@ -4,7 +4,7 @@
 
 ## Status
 
-**Finish, then done and maintained.** The site is live. The items under Now bring its pages in line with the current apps, and two small follow-ups come after them. From then on, the site changes only when an app ships, is renamed, or changes what it does with data.
+**Finish, then done and maintained.** The site is live and the items under Now have shipped. Two small follow-ups remain under Next. After them, the site changes only when an app ships, is renamed, or changes what it does with data, or when the site needs a fix or security update.
 
 ## Vision
 
