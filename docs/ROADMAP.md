@@ -28,7 +28,7 @@ Shipped on 23 December 2026:
 
 ## Later
 
-Nothing planned. Fixes and security updates only.
+Nothing planned. The site changes only when an app ships, is renamed, or changes what it does with data, or when the site needs a fix or security update.
 
 ## Not doing
 
