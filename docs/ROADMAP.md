@@ -28,7 +28,7 @@ Shipped on 23 December 2026:
 
 ## Later
 
-Nothing planned. Fixes and security updates only.
+Nothing planned. Status says when the site still changes.
 
 ## Not doing
 
