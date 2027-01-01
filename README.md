@@ -25,4 +25,4 @@ Output goes to `dist/`.
 
 ## Deploy
 
-A push to `main`, or a manual run on `main`, builds the site and deploys it to GitHub Pages through `.github/workflows/pages.yml`. A pull request, or a manual run on another branch, only builds. A push to a branch without a pull request does not start a build.
+A push to `main`, or a manual run on `main`, builds the site and deploys it to GitHub Pages through `.github/workflows/pages.yml`. A later push or manual run on `main` cancels a run that is still going, so the older one may not deploy. A pull request, or a manual run on another branch, only builds. A push to a branch without a pull request does not start a build.
